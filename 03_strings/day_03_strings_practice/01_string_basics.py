@@ -1,4 +1,4 @@
-# Day 4 - String Basics
+# Day 3 - String Basics
 # Practice: concatenation and repetition
 
 first_name = input("Enter the first name: ")

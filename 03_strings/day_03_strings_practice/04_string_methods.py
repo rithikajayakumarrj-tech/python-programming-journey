@@ -1,4 +1,4 @@
-# Day 4 - String Methods
+# Day 3 - String Methods
 # Practice: common built-in string methods
 
 word = input("Enter the word: ")

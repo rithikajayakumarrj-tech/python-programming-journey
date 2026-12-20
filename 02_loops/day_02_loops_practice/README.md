@@ -1,6 +1,6 @@
-# Day 3 – Python Loops Practice
+# Day 2 – Python Loops Practice
 
-This folder contains 13 independent practice programs completed on 19 December 2026.
+This folder contains 13 independent practice programs completed during the Day 2 loops lesson.
 
 ## Topics covered
 - `for` and `while` loops

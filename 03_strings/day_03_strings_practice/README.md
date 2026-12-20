@@ -1,6 +1,6 @@
-# Day 4 – Python Strings: Concepts, Practice & Mini Projects
+# Day 3 – Python Strings: Concepts, Practice & Mini Projects
 
-This folder contains the Day 4 string practice programs completed during my Python learning journey.
+This folder contains the Day 3 string practice programs completed during my Python learning journey.
 
 ## Practice Programs
 1. String Basics – concatenation and repetition

@@ -1,4 +1,4 @@
-# Day 4 - String Indexing
+# Day 3 - String Indexing
 # Practice: positive and negative indexing
 
 word = input("Enter the word: ")

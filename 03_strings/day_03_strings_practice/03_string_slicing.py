@@ -1,4 +1,4 @@
-# Day 4 - String Slicing
+# Day 3 - String Slicing
 # Practice: start, stop, and step
 
 word = input("Enter the word: ")
